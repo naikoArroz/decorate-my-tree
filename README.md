@@ -10,5 +10,7 @@ my site => xmastree.naikoarroz.dev
 or 
 github pages => naikoarroz.github.io/decorate-my-tree
 
+some of the time coding was retyping code, idk how much, probbly 20 min? (the code from the guide)
+
 screenshot of the main page:
 ![screenshot](print.png)

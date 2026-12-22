@@ -15,7 +15,7 @@
         <button id = "hangButton"> leave me a gift ;3</button>
         <button id = "cancelButton" class = "outline" hidden> cancel ;c</button>
         <p id="hint" hidden> tap the tree where you want your gift to be!</p>
-        <dialog if="writeBox">
+        <dialog id="writeBox">
 
             <form id="form">
 
@@ -26,8 +26,8 @@
                 <div id="picker">
 
                     <label><input type="radio" name="gift" value="gift1.png" checked> <img src="gift1.png"></label>
-                    <label><input type="radio" name="gift" value="gift2.png" checked> <img src="gift2.png"></label>
-                    <label><input type="radio" name="gift" value="gift3.png" checked> <img src="gift3.png"></label>
+                    <label><input type="radio" name="gift" value="gift2.png" > <img src="gift2.png"></label>
+                    <label><input type="radio" name="gift" value="gift3.png" > <img src="gift3.png"></label>
 
                 </div>
                 <label for="nameInput">your name</label>
@@ -44,14 +44,14 @@
             </form>
 
         </dialog>
-        <button id="readBox">
+        <dialog id="readBox">
 
             <img id="readGift" alt="" width="80">
             <p id="readMessage"></p>
             <p id="readName" class="note"></p>
             <button id="closeButton" class="outline">close</button>
 
-        </button>
+        </dialog>
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
         <script src="script.js"></script>

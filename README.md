@@ -7,6 +7,7 @@ rlly cool project, i loved doing it
 
 u can acess it at:
 [my site](xmastree.naikoarroz.dev) (xmastree.naikoarroz.dev)
+or
 [github pages](decorate-my-tree.naikoarroz.github.io) (decorate-my-tree.naikoarroz.github.io)
 
 screenshot of the main page:

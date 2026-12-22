@@ -6,9 +6,11 @@ to use it u just simply need to click the button "leave me a gift ;3" in the pag
 rlly cool project, i loved doing it
 
 u can acess it at:
-[my site](xmastree.naikoarroz.dev) (xmastree.naikoarroz.dev)
+<a href="xmastree.naikoarroz.dev" target="_blank" rel="noopener noreferrer">my site</a>
+(xmastree.naikoarroz.dev)
 or
-[github pages](decorate-my-tree.naikoarroz.github.io) (decorate-my-tree.naikoarroz.github.io)
+<a href="decorate-my-tree.naikoarroz.github.io" target="_blank" rel="noopener noreferrer">github pages</a>
+(decorate-my-tree.naikoarroz.github.io)
 
 screenshot of the main page:
 ![screenshot](print.png)

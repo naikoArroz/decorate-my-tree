@@ -8,7 +8,7 @@ rlly cool project, i loved doing it
 u can acess it at:
 my site => xmastree.naikoarroz.dev
 or 
-github pages => decorate-my-tree.naikoarroz.github.io
+github pages => naikoarroz.github.io/decorate-my-tree
 
 screenshot of the main page:
 ![screenshot](print.png)
